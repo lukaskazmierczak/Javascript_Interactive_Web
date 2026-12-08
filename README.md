@@ -2,7 +2,7 @@
 
 **Project Overview**
 
-This repository showcases a few illustrative projects developed during the CodeWizardsHQ Level II Web Development course sequence completed in June 2024. The four-course program advanced my web development skills through responsive design, JavaScript programming, and interactive web applications. The project these concepts together, demonstrating front-end development and user interface design.
+This repository showcases a few illustrative projects developed during the CodeWizardsHQ Level II Web Development course sequence completed in June 2024. The four-course program advanced my web development skills through responsive design, JavaScript programming, and interactive web applications. The project brings these concepts together, demonstrating front-end development and user interface design.
 
 **Technical Skills** 
 
