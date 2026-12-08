@@ -60,6 +60,9 @@ var enemy = "<img src='enemy.png' class='enemy'>";
  }
    function checkKey(event) {
       var keyPressed = event.code;
+      if (keyPressed == 'ArrowRight' || keyPressed == 'ArrowLeft' || keyPressed == 'Space') {
+        event.preventDefault(); // stop the page from scrolling while playing
+      }
       if (keyPressed == 'ArrowRight') {
         var rightCSS = {
           'left': '+=20px'
