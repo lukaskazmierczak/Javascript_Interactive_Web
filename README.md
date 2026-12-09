@@ -18,7 +18,7 @@ These are projects from the CodeWizardsHQ Level II Web Development courses, whic
 >
 ><img src="images/fruit-zen.png" width="400" alt="Fruit Zen screenshot"><br>
 
-## General Programming Foundations
+## Coding Foundations
 *Research code has to actually work, and it's the basics like planning a program, using classes and testing that make that happen.*
 
 >[**Space Impact (JavaScript Arcade Game)**](https://github.com/lukaskazmierczak/Javascript_Interactive_Web/tree/main/Space%20Impact)<br>
