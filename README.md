@@ -44,5 +44,5 @@ Program · CodeWizardsHQ Level II <br>
 Technologies · HTML, CSS, JavaScript, jQuery, AJAX, Flexbox <br>
 
 
-**December 2026 update** <br>
-In December 2026 I went back through my old coursework, imported the code from my coursework repos into GitHub and cleaned it up. I used an AI assistant to help fix bugs, write these descriptions and set up the run links. The original programs are my own work from the classes listed above.
+**Fall 2026 update** <br>
+In Fall 2026 I went back through my old coursework, imported the code from my coursework repos into GitHub and cleaned it up. I used an AI assistant to help fix bugs, write these descriptions and set up the run links. The original programs are my own work from the classes listed above.
