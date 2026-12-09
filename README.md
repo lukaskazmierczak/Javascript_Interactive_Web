@@ -9,7 +9,7 @@ These are projects from the CodeWizardsHQ Level II Web Development courses, whic
 ▶ Both games run right in your browser. Look for the **Run demo** links below, or check out my [portfolio site](https://lukaskazmierczak.github.io).
 
 ## Probability & Simulation
-*Quantum measurements are random so I need to be able to simulate randomness and check if the results match what probability predicts.*
+*Quantum measurements are random, so I need to be able to simulate randomness and check if the results match what probability predicts.*
 
 >[**Fruit Zen (Slot Machine Game)**](https://github.com/lukaskazmierczak/Javascript_Interactive_Web/tree/main/Fruit%20Zen)<br>
 >*CodeWizardsHQ · Level II · Aug 2023*<br>
@@ -19,7 +19,7 @@ These are projects from the CodeWizardsHQ Level II Web Development courses, whic
 ><img src="images/fruit-zen.png" width="400" alt="Fruit Zen screenshot"><br>
 
 ## General Programming Foundations
-*Research code has to actually work, and its the basics like planning a program, using classes and testing that make that happen.*
+*Research code has to actually work, and it's the basics like planning a program, using classes and testing that make that happen.*
 
 >[**Space Impact (JavaScript Arcade Game)**](https://github.com/lukaskazmierczak/Javascript_Interactive_Web/tree/main/Space%20Impact)<br>
 >*CodeWizardsHQ · Level II · Oct 2023*<br>
